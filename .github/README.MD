@@ -22,6 +22,7 @@ Ready-to-use prompt templates for specific C# development scenarios:
 
 - **[C# Async Best Practices](prompts/csharp-async-best-practices.prompt.md)** - Analyze and improve async patterns
 - **[Documentation Generator](prompts/csharp-documentation-generator.prompt.md)** - Generate comprehensive XML documentation
+- **[Performance Analyzer](prompts/csharp-performance-analyzer.prompt.md)** - Memory allocation analysis and performance optimization
 
 ### 🧩 Custom Chat Modes
 Specialized chat modes for different development workflows:
@@ -158,7 +159,8 @@ Chat Modes are specialized AI personalities for different development scenarios.
 │   └── entity-framework-core.instructions.md
 ├── prompts/                        # Reusable prompt templates
 │   ├── csharp-async-best-practices.prompt.md
-│   └── csharp-documentation-generator.prompt.md
+│   ├── csharp-documentation-generator.prompt.md
+│   └── csharp-performance-analyzer.prompt.md
 └── chatmodes/                      # Custom chat modes
     ├── csharp-mentor.chatmode.md
     ├── 4.1-Beast.chatmode.md
@@ -635,7 +637,8 @@ applyTo: '**/*.cs'                    # Proper glob pattern
 │   └── entity-framework-core.instructions.md       # EF Core optimization
 ├── prompts/                        # 🎯 Automation commands
 │   ├── csharp-async-best-practices.prompt.md       # Async code analysis
-│   └── csharp-documentation-generator.prompt.md    # XML doc generation
+│   ├── csharp-documentation-generator.prompt.md    # XML doc generation
+│   └── csharp-performance-analyzer.prompt.md       # Performance analysis
 └── chatmodes/                      # 🧩 AI assistants
     ├── csharp-mentor.chatmode.md                   # Learning & guidance
     ├── 4.1-Beast.chatmode.md                       # High-performance coding
@@ -647,6 +650,7 @@ applyTo: '**/*.cs'                    # Proper glob pattern
 |---------|---------|---------------|
 | `/csharp-async-best-practices` | Analyze async code patterns | Code reviews, performance optimization |
 | `/csharp-documentation-generator` | Generate XML documentation | API documentation, code completion |
+| `/csharp-performance-analyzer` | Memory allocation and performance analysis | Performance optimization, bottleneck identification |
 
 #### Chat Mode Switching
 | Mode | Personality | Use Cases |
