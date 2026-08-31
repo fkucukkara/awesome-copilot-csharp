@@ -1,3 +1,5 @@
+
+
 # 🤖 Awesome GitHub Copilot - C# Development Edition
 
 > A specialized collection of GitHub Copilot customizations focused on C# and .NET development
@@ -12,7 +14,7 @@ This repository extends the official [awesome-copilot](https://github.com/github
 ### 📋 Custom Instructions
 Enhance GitHub Copilot's behavior for C# development with specialized instruction sets:
 
-- **[C# Development](copilot-instructions.md)** - Core C# development guidelines and best practices
+- **[C# Development](.github/copilot-instructions.md)** - Core C# development guidelines and best practices
 - **[Async Programming](instructions/csharp-async-programming.instructions.md)** - Async/await patterns and best practices
 - **[Testing Best Practices](instructions/csharp-testing.instructions.md)** - Unit testing, integration testing, and TDD
 - **[Entity Framework Core](instructions/entity-framework-core.instructions.md)** - EF Core patterns and optimization
@@ -606,7 +608,7 @@ applyTo: '**/*.cs'                    # Proper glob pattern
 2. **Create detailed issue** with reproduction steps
 3. **Include environment info** (VS Code version, Copilot version)
 
-#### � Have Questions?
+#### ? Have Questions?
 1. **Check documentation** in this README
 2. **Look at examples** in existing files
 3. **Ask in discussions** for help with contributions
@@ -677,6 +679,7 @@ applyTo: '**/*.cs'                    # Proper glob pattern
 #### Code Review Process
 1. **Select**: Code to review in VS Code
 2. **Run**: Appropriate analysis prompt (e.g., `/csharp-async-best-practices`)
+3. **
 3. **Apply**: Suggested improvements
 4. **Document**: Changes with generated documentation
 
